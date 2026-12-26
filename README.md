@@ -1,4 +1,3 @@
-# Student Management System
-
-Developed using Python.
-Maintained by CSE Students.
+# 
+This is a student management project
+Developed by CSE student
